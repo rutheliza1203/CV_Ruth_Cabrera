@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacto de Ruth Elizabeth Cabrera Briones - WhatsApp, Correo Electrónico y formulario de contacto directo.">
+  <title>Contacto | Ruth Cabrera - Portafolio Web</title>
+  <!-- Hojas de estilo oficiales -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Encabezado y Navegación Compartida -->
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">
+        <span>Ruth</span><span class="logo-accent">Cabrera</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación">
+        <span class="menu-toggle-icon"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="about.html" class="nav-link">Sobre mí</a></li>
+        <li><a href="skills.html" class="nav-link">Habilidades</a></li>
+        <li><a href="projects.html" class="nav-link">Proyectos</a></li>
+        <li><a href="contact.html" class="nav-link">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido Principal: Contacto -->
+  <main class="section">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag">Hablemos</span>
+        <h1 class="section-title">Canales de Contacto</h1>
+        <p class="section-description">
+          Guayaquil, Ecuador &bull; ¿Tienes una oportunidad en preventa tecnológica, gestión de proyectos o TI? Elige tu canal preferido o envíame un mensaje directo.
+        </p>
+      </div>
+
+      <!-- Cuadrícula de Contacto (Canales Directos + Formulario) -->
+      <div class="contact-grid">
+
+        <!-- Columna Izquierda: 3 Tarjetas de Canales Directos -->
+        <aside class="contact-channels">
+
+          <!-- Canal 1: WhatsApp -->
+          <article class="channel-card">
+            <div class="channel-header">
+              <span class="channel-icon">💬</span>
+              <h2 class="channel-title">WhatsApp Directo</h2>
+            </div>
+            <p class="channel-info">+593 096 336 3659</p>
+            <div class="channel-actions">
+              <a href="https://wa.me/593963363659?text=Hola%20Ruth,%20vi%20tu%20portafolio%20web%20y%20me%20gustar%C3%ADa%20conversar%20contigo." 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="btn btn-whatsapp">
+                Chatear en WhatsApp
+              </a>
+            </div>
+          </article>
+
+          <!-- Canal 2: LinkedIn -->
+          <article class="channel-card">
+            <div class="channel-header">
+              <span class="channel-icon">💼</span>
+              <h2 class="channel-title">Perfil en LinkedIn</h2>
+            </div>
+            <p class="channel-info">Ruth Elizabeth Cabrera Briones</p>
+            <div class="channel-actions">
+              <a href="https://www.linkedin.com" 
+                 target="_blank" 
+                 rel="noopener noreferrer" 
+                 class="btn btn-outline">
+                Conectar en LinkedIn
+              </a>
+            </div>
+          </article>
+
+          <!-- Canal 3: Correo Electrónico con botón de copiado -->
+          <article class="channel-card">
+            <div class="channel-header">
+              <span class="channel-icon">✉️</span>
+              <h2 class="channel-title">Correo Electrónico</h2>
+            </div>
+            <p class="channel-info">rutheliza1203@gmail.com</p>
+            <div class="channel-actions">
+              <a href="mailto:rutheliza1203@gmail.com" class="btn btn-primary">
+                Enviar Correo
+              </a>
+              <button type="button" id="copy-email-btn" class="btn btn-outline">
+                Copiar Correo
+              </button>
+            </div>
+          </article>
+
+        </aside>
+
+        <!-- Columna Derecha: Tarjeta con Formulario Interactivo -->
+        <section class="contact-form-card">
+          <h2 class="form-title">Envíame un mensaje</h2>
+          <p class="form-subtitle">Completa el formulario y decide si prefieres enviarlo por Correo o directamente a mi WhatsApp.</p>
+
+          <!-- Contenedor para mensajes de éxito o error gestionados por JS -->
+          <div id="form-feedback" class="form-feedback" role="alert" aria-live="polite"></div>
+
+          <form id="contact-form" novalidate>
+            <!-- Campo: Nombre -->
+            <div class="form-group">
+              <label for="name" class="form-label">Nombre completo *</label>
+              <input type="text" id="name" name="name" class="form-input" placeholder="Ej. Ana García" required>
+            </div>
+
+            <!-- Campo: Correo Electrónico -->
+            <div class="form-group">
+              <label for="email" class="form-label">Correo electrónico *</label>
+              <input type="email" id="email" name="email" class="form-input" placeholder="nombre@correo.com" required>
+            </div>
+
+            <!-- Campo: Asunto -->
+            <div class="form-group">
+              <label for="subject" class="form-label">Asunto *</label>
+              <input type="text" id="subject" name="subject" class="form-input" placeholder="Ej. Oportunidad en Preventa Tecnológica" required>
+            </div>
+
+            <!-- Campo: Mensaje -->
+            <div class="form-group">
+              <label for="message" class="form-label">Mensaje *</label>
+              <textarea id="message" name="message" class="form-textarea" placeholder="Escribe aquí los detalles de tu consulta o propuesta..." rows="5" required></textarea>
+            </div>
+
+            <!-- Botones de Acción: Enviar por Correo o Enviar por WhatsApp -->
+            <div class="form-actions">
+              <button type="submit" class="btn btn-primary">
+                ✉️ Enviar por Correo
+              </button>
+              <button type="button" id="send-whatsapp-btn" class="btn btn-whatsapp">
+                💬 Enviar por WhatsApp
+              </button>
+            </div>
+          </form>
+        </section>
+
+      </div>
+    </div>
+  </main>
+
+  <!-- Pie de Página Compartido -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> Ruth Elizabeth Cabrera Briones. Desarrollado con HTML5, CSS3 y JavaScript Puro.
+      </p>
+      <div class="footer-links">
+        <a href="mailto:rutheliza1203@gmail.com" class="footer-link">Correo</a>
+        <a href="https://wa.me/593963363659" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp</a>
+        <a href="contact.html" class="footer-link">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts: Global y Específico de Contacto -->
+  <script src="js/main.js"></script>
+  <script src="js/contact.js"></script>
+</body>
+</html>

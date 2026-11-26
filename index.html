@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portafolio Web Personal de Ruth Elizabeth Cabrera Briones - Ingeniería en Tecnología de la Información y Pasante de Preventa Tecnológica.">
+  <title>Inicio | Ruth Cabrera - Portafolio Web</title>
+  <!-- Hojas de estilo oficiales (global.css primero, luego pages.css) -->
+  <link rel="stylesheet" href="css/global.css">
+  <link rel="stylesheet" href="css/pages.css">
+</head>
+<body>
+
+  <!-- Encabezado y Navegación Compartida -->
+  <header class="site-header">
+    <nav class="navbar container">
+      <a href="index.html" class="logo">
+        <span>Ruth</span><span class="logo-accent">Cabrera</span>
+      </a>
+      <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú de navegación">
+        <span class="menu-toggle-icon"></span>
+      </button>
+      <ul class="nav-menu" id="nav-menu">
+        <li><a href="index.html" class="nav-link">Inicio</a></li>
+        <li><a href="about.html" class="nav-link">Sobre mí</a></li>
+        <li><a href="skills.html" class="nav-link">Habilidades</a></li>
+        <li><a href="projects.html" class="nav-link">Proyectos</a></li>
+        <li><a href="contact.html" class="nav-link">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido Principal: Página de Inicio -->
+  <main>
+    <!-- Sección Hero de Presentación -->
+    <section class="section">
+      <div class="container hero">
+        <div class="hero-image-container">
+          <img src="assets/img/fotorc.png" alt="Perfil de Ruth Elizabeth Cabrera Briones" class="hero-avatar">
+        </div>
+
+        <div class="hero-content">
+          <span class="hero-greeting">👋 ¡Hola, bienvenido a mi portafolio!</span>
+          <h1 class="hero-title">
+            Soy <span class="hero-title-highlight">Ruth Elizabeth Cabrera Briones</span>
+          </h1>
+          <p class="hero-role">Ingeniera de Proyectos Junior &amp; Estudiante de Ingeniería en TI (10mo Semestre)</p>
+          <p class="hero-description">
+            Cuento con más de cuatro años de experiencia combinada en administración, logística, coordinación operativa y gestión de proyectos en entornos portuarios, consolidando mi carrera en el sector tecnológico. Desde el 12 de agosto de 2026 me desempeño como Ingeniera de Proyectos Junior en HITSS ECUADOR (donde previamente inicié como Pasante de Preventa), colaborando en gestión de proyectos, análisis de requerimientos y plataformas como Salesforce, Redmine y ServiceNow.
+          </p>
+          <div class="hero-actions">
+            <a href="projects.html" class="btn btn-primary">Ver casos y proyectos &rarr;</a>
+            <a href="contact.html" class="btn btn-outline">Contáctame</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sección de Resumen y Fortalezas Clave -->
+    <section class="section" style="padding-top: 10px;">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">Perfil Profesional</span>
+          <h2 class="section-title">¿Qué aporto a los equipos y proyectos?</h2>
+          <p class="section-description">
+            Organización, resolución inmediata de novedades en sitio, adaptabilidad y enfoque en la optimización de procesos mediante herramientas digitales.
+          </p>
+        </div>
+
+        <div class="highlights-grid">
+          <!-- Tarjeta 1 -->
+          <article class="highlight-card">
+            <div class="highlight-icon">💼</div>
+            <h3 class="highlight-title">Preventa y Plataformas CRM/ERP</h3>
+            <p class="highlight-text">
+              Experiencia en administración de Salesforce, monitoreo de flujos en Redmine y control documental en ServiceNow para el seguimiento de oportunidades comerciales y propuestas técnicas.
+            </p>
+          </article>
+
+          <!-- Tarjeta 2 -->
+          <article class="highlight-card">
+            <div class="highlight-icon">🚢</div>
+            <h3 class="highlight-title">Coordinación Operativa y Logística</h3>
+            <p class="highlight-text">
+              Más de 4 años supervisando personal técnico en campo, abastecimiento de insumos críticos, proformas, facturación y control de accesos en entornos portuarios (TPG).
+            </p>
+          </article>
+
+          <!-- Tarjeta 3 -->
+          <article class="highlight-card">
+            <div class="highlight-icon">📊</div>
+            <h3 class="highlight-title">Análisis y Mejora Continua</h3>
+            <p class="highlight-text">
+              Extracción y análisis de bases de datos para estructurar informes gerenciales mediante tablas dinámicas, gráficos estadísticos y levantamiento de requerimientos.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Pie de Página Compartido -->
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p class="footer-copy">
+        &copy; <span id="current-year"></span> Ruth Elizabeth Cabrera Briones. Desarrollado con HTML5, CSS3 y JavaScript Puro.
+      </p>
+      <div class="footer-links">
+        <a href="mailto:rutheliza1203@gmail.com" class="footer-link">Correo</a>
+        <a href="https://wa.me/593963363659" target="_blank" rel="noopener noreferrer" class="footer-link">WhatsApp</a>
+        <a href="contact.html" class="footer-link">Contacto</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Script Global -->
+  <script src="js/main.js"></script>
+</body>
+</html>

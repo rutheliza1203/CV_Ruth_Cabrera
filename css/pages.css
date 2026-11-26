@@ -1,0 +1,769 @@
+/* ==========================================================================
+   PORTAFOLIO PERSONAL - ESTILOS ESPECÍFICOS DE PÁGINAS (pages.css)
+   Contiene: Estilos de Inicio, Sobre mí, Habilidades, Proyectos y Contacto.
+   Diseño compacto sin espacios vacíos excesivos en escritorio y móvil.
+   ========================================================================== */
+
+/* ==========================================================================
+   1. PÁGINA 1: INICIO (index.html)
+   ========================================================================== */
+
+/* Sección Hero: Texto a la izquierda y Foto a la derecha */
+.hero {
+  padding-top: 16px;
+  padding-bottom: 12px;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.hero-content {
+  flex: 1;
+  min-width: 0;
+  order: 1;
+}
+
+.hero-greeting {
+  font-size: 0.88rem;
+  font-weight: 600;
+  color: var(--color-primary);
+  margin-bottom: 6px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.hero-title {
+  font-size: 2rem;
+  font-weight: 800;
+  line-height: 1.15;
+  color: var(--color-text);
+  margin-bottom: 6px;
+}
+
+.hero-title-highlight {
+  background: linear-gradient(135deg, #0284c7 0%, #38bdf8 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.hero-role {
+  font-size: 1rem;
+  font-weight: 600;
+  color: var(--color-text-muted);
+  margin-bottom: 10px;
+}
+
+.hero-description {
+  font-size: 0.88rem;
+  color: var(--color-text-muted);
+  max-width: 580px;
+  margin-bottom: 14px;
+  line-height: 1.5;
+}
+
+.hero-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.hero-image-container {
+  flex: 0 0 auto;
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  order: 2;
+}
+
+.hero-avatar {
+  width: 190px;
+  height: 190px;
+  border-radius: var(--radius-full);
+  border: 3px solid #ffffff;
+  box-shadow: 0 6px 20px rgba(56, 189, 248, 0.25);
+  object-fit: cover;
+  transition: var(--transition);
+}
+
+.hero-avatar:hover {
+  transform: scale(1.03);
+  box-shadow: 0 10px 26px rgba(56, 189, 248, 0.35);
+}
+
+/* Sección Resumen / Destacados */
+.highlights-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 14px;
+  margin-top: 10px;
+}
+
+.highlight-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  transition: var(--transition);
+  display: flex;
+  flex-direction: column;
+}
+
+.highlight-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-md);
+}
+
+.highlight-icon {
+  font-size: 1.35rem;
+  margin-bottom: 8px;
+  width: 38px;
+  height: 38px;
+  background-color: rgba(56, 189, 248, 0.12);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.highlight-title {
+  font-size: 0.98rem;
+  color: var(--color-text);
+  margin-bottom: 4px;
+  font-weight: 700;
+}
+
+.highlight-text {
+  color: var(--color-text-muted);
+  font-size: 0.83rem;
+  line-height: 1.45;
+}
+
+/* ==========================================================================
+   2. PÁGINA 2: SOBRE MÍ (about.html)
+   Izquierda: Sobre mí | Derecha: Trayectoria (Experiencia + Formación)
+   ========================================================================== */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.25fr;
+  gap: 18px;
+  align-items: start;
+}
+
+.about-trajectory-col {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.about-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 18px 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.about-card-title {
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 6px;
+}
+
+.about-paragraph {
+  color: var(--color-text-muted);
+  font-size: 0.86rem;
+  line-height: 1.5;
+  margin-bottom: 8px;
+}
+
+.about-cv-action {
+  margin-top: 12px;
+  padding-top: 12px;
+  border-top: 1px solid var(--color-border);
+}
+
+/* Línea de tiempo */
+.timeline-list {
+  position: relative;
+  padding-left: 18px;
+}
+
+.timeline-list::before {
+  content: "";
+  position: absolute;
+  left: 5px;
+  top: 6px;
+  bottom: 6px;
+  width: 2px;
+  background-color: var(--color-border);
+}
+
+.timeline-item {
+  position: relative;
+  margin-bottom: 14px;
+}
+
+.timeline-item:last-child {
+  margin-bottom: 0;
+}
+
+.timeline-dot {
+  position: absolute;
+  left: -18px;
+  top: 4px;
+  width: 11px;
+  height: 11px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-primary);
+  border: 2px solid var(--color-surface);
+  box-shadow: 0 0 0 2px var(--color-border);
+}
+
+.timeline-date {
+  font-size: 0.74rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  margin-bottom: 2px;
+  text-transform: uppercase;
+  letter-spacing: 0.4px;
+  display: block;
+}
+
+.timeline-title {
+  font-size: 0.94rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 2px;
+}
+
+.timeline-institution {
+  font-size: 0.8rem;
+  color: var(--color-primary-hover);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.timeline-description {
+  font-size: 0.81rem;
+  color: var(--color-text-muted);
+  line-height: 1.45;
+}
+
+/* ==========================================================================
+   3. PÁGINA 3: HABILIDADES EN TARJETITAS (skills.html)
+   ========================================================================== */
+
+.skills-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.skill-category {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 16px;
+  box-shadow: var(--shadow-sm);
+}
+
+.skill-category-title {
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  border-bottom: 1px solid var(--color-border);
+  padding-bottom: 6px;
+}
+
+.skill-category-icon {
+  width: 20px;
+  height: 20px;
+  object-fit: contain;
+}
+
+/* Cuadrícula de tarjetitas */
+.skills-cards-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(195px, 1fr));
+  gap: 10px;
+}
+
+.skill-mini-card {
+  background-color: #f8fcff;
+  border: 1px solid #bae6fd;
+  border-radius: var(--radius-md);
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: var(--transition);
+}
+
+.skill-mini-card:hover {
+  background-color: #e0f2fe;
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.skill-card-top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.skill-icon-box {
+  width: 36px;
+  height: 36px;
+  background-color: #ffffff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-sm);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 5px;
+}
+
+.skill-logo {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.skill-level-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: #0369a1;
+  background-color: #e0f2fe;
+  border: 1px solid #bae6fd;
+  padding: 2px 7px;
+  border-radius: var(--radius-full);
+  white-space: nowrap;
+}
+
+.skill-name {
+  font-size: 0.88rem;
+  font-weight: 700;
+  color: var(--color-text);
+  line-height: 1.25;
+}
+
+.skill-detail {
+  font-size: 0.77rem;
+  color: var(--color-text-muted);
+  line-height: 1.35;
+  flex: 1;
+}
+
+.progress-bar {
+  width: 100%;
+  height: 6px;
+  background-color: #dbeafe;
+  border-radius: var(--radius-full);
+  overflow: hidden;
+  margin-top: 2px;
+}
+
+.progress-fill {
+  height: 100%;
+  border-radius: var(--radius-full);
+  background: linear-gradient(90deg, var(--color-primary), var(--color-secondary));
+  transition: width 0.8s ease-in-out;
+}
+
+/* ==========================================================================
+   4. PÁGINA 4: PROYECTOS (projects.html)
+   ========================================================================== */
+
+.projects-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(270px, 1fr));
+  gap: 16px;
+}
+
+.project-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: var(--transition);
+}
+
+.project-card:hover {
+  transform: translateY(-3px);
+  border-color: var(--color-primary);
+  box-shadow: var(--shadow-lg);
+}
+
+.project-img-wrapper {
+  position: relative;
+  width: 100%;
+  height: 140px;
+  overflow: hidden;
+  background-color: #e0f2fe;
+}
+
+.project-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.project-card:hover .project-img {
+  transform: scale(1.04);
+}
+
+.project-content {
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.project-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 6px;
+}
+
+.project-description {
+  font-size: 0.82rem;
+  color: var(--color-text-muted);
+  line-height: 1.45;
+  margin-bottom: 10px;
+  flex: 1;
+}
+
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px;
+}
+
+/* ==========================================================================
+   5. PÁGINA 5: CONTACTO (contact.html)
+   ========================================================================== */
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 18px;
+  align-items: start;
+}
+
+/* Columna Izquierda: Tarjetas de Canales Directos */
+.contact-channels {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.channel-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 14px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  transition: var(--transition);
+}
+
+.channel-card:hover {
+  border-color: var(--color-primary);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.channel-header {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.channel-icon {
+  font-size: 1.2rem;
+  width: 34px;
+  height: 34px;
+  background-color: rgba(56, 189, 248, 0.12);
+  border-radius: var(--radius-md);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.channel-title {
+  font-size: 0.95rem;
+  font-weight: 700;
+  color: var(--color-text);
+}
+
+.channel-info {
+  font-size: 0.83rem;
+  color: var(--color-text-muted);
+  word-break: break-all;
+}
+
+.channel-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 2px;
+  flex-wrap: wrap;
+}
+
+.channel-actions .btn {
+  padding: 6px 12px;
+  font-size: 0.78rem;
+}
+
+/* Columna Derecha: Tarjeta de Formulario */
+.contact-form-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-lg);
+  padding: 18px 16px;
+  box-shadow: var(--shadow-md);
+}
+
+.form-title {
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.form-subtitle {
+  font-size: 0.83rem;
+  color: var(--color-text-muted);
+  margin-bottom: 12px;
+}
+
+/* Alertas / Feedback */
+.form-feedback {
+  display: none;
+  padding: 8px 12px;
+  border-radius: var(--radius-md);
+  margin-bottom: 12px;
+  font-size: 0.82rem;
+  line-height: 1.4;
+}
+
+.form-feedback.alert-error {
+  display: block;
+  background-color: rgba(239, 68, 68, 0.12);
+  border: 1px solid var(--color-error);
+  color: #991b1b;
+}
+
+.form-feedback.alert-success {
+  display: block;
+  background-color: rgba(16, 185, 129, 0.12);
+  border: 1px solid var(--color-success);
+  color: #065f46;
+}
+
+/* Campos de Formulario */
+.form-group {
+  margin-bottom: 10px;
+}
+
+.form-label {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-text);
+  margin-bottom: 4px;
+}
+
+.form-input,
+.form-textarea {
+  width: 100%;
+  padding: 8px 10px;
+  background-color: #f8fcff;
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  color: var(--color-text);
+  font-size: 0.84rem;
+  transition: var(--transition);
+}
+
+.form-input:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(56, 189, 248, 0.2);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 80px;
+}
+
+/* Botones del formulario */
+.form-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 12px;
+  flex-wrap: wrap;
+}
+
+.form-actions .btn {
+  flex: 1;
+}
+
+.btn-whatsapp {
+  background-color: #25d366;
+  color: #072e15;
+  font-weight: 700;
+}
+
+.btn-whatsapp:hover {
+  background-color: #22bf5b;
+  color: #072e15;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 14px rgba(37, 211, 102, 0.35);
+}
+
+/* ==========================================================================
+   6. MEDIA QUERIES PARA PÁGINAS ESPECÍFICAS (< 992px y < 768px)
+   ========================================================================== */
+
+@media (max-width: 992px) {
+  /* En tablet y móvil mantenemos la foto a la derecha y el texto a la izquierda */
+  .hero {
+    flex-direction: row;
+    align-items: flex-start;
+    text-align: left;
+    gap: 16px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .hero-avatar {
+    width: 135px;
+    height: 135px;
+  }
+
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .highlights-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+}
+
+@media (max-width: 768px) {
+  /* En móvil el texto rodea la imagen a la derecha y ocupa todo el ancho debajo de ella */
+  .hero {
+    display: block;
+    overflow: hidden;
+    padding-top: 6px;
+    padding-bottom: 10px;
+  }
+
+  .hero-image-container {
+    float: right;
+    margin: 2px 0 8px 14px;
+    shape-outside: circle(50%);
+  }
+
+  .hero-avatar {
+    width: 96px;
+    height: 96px;
+    border-width: 2px;
+  }
+
+  .hero-actions {
+    clear: both;
+  }
+
+  .hero-greeting {
+    font-size: 0.78rem;
+    margin-bottom: 4px;
+  }
+
+  .hero-title {
+    font-size: 1.35rem;
+    line-height: 1.15;
+    margin-bottom: 4px;
+  }
+
+  .hero-role {
+    font-size: 0.84rem;
+    margin-bottom: 6px;
+  }
+
+  .hero-description {
+    font-size: 0.8rem;
+    line-height: 1.45;
+    margin-bottom: 12px;
+  }
+
+  .hero-actions .btn {
+    padding: 6px 12px;
+    font-size: 0.78rem;
+  }
+
+  .highlight-card,
+  .about-card,
+  .skill-category,
+  .contact-form-card,
+  .channel-card {
+    padding: 14px;
+  }
+
+  .skills-cards-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .form-actions {
+    flex-direction: column;
+  }
+
+  .form-actions .btn {
+    width: 100%;
+  }
+
+  .channel-actions {
+    flex-direction: column;
+  }
+
+  .channel-actions .btn {
+    width: 100%;
+  }
+
+  .projects-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 420px) {
+  .skills-cards-grid {
+    grid-template-columns: 1fr;
+  }
+}
